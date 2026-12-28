@@ -1,0 +1,37 @@
+finding_id,finding_type,rule_ref,system,account,person_id,evidence,severity,action
+F-001,LEAVER_ENABLED,AR-1,directory,aarti.deshpande,GCL-0181,HR status = Left; exit_date = 14-11-2026; directory enabled = TRUE.,High,Disable within 1 working day.
+F-002,LEAVER_ENABLED,AR-1,directory,harshad.shaikh,GCL-0182,HR status = Left; exit_date = 16-10-2026; directory enabled = TRUE.,High,Disable within 1 working day.
+F-003,LEAVER_ENABLED,AR-1,directory,komal.salunkhe,GCL-0060,HR status = Left; exit_date = 31-03-2025; directory enabled = TRUE.,High,Disable within 1 working day.
+F-004,LEAVER_ENABLED,AR-1,vpn,aarti.deshpande,GCL-0181,"HR status = Left; exit_date = 14-11-2026; VPN enabled status= ""yes""; group = Staff;",High,Disable within 1 working day.
+F-005,LEAVER_ENABLED,AR-1,vpn,harshad.shaikh,GCL-0182,"HR status = Left; exit_date = 16-10-2026; VPN enabled status= ""yes""; group = Staff;",High,Disable within 1 working day.
+F-006,LEAVER_ENABLED,AR-1,vpn,komal.salunkhe,GCL-0060,"HR status = Left; exit_date = 31-03-2025; VPN enabled status= ""yes""; group = Admin;",High,Disable within 1 working day.
+F-007,LEAVER_ENABLED,AR-1,vpn,madhuri.gavade,GCL-0037,"HR status = Left; exit_date = 30-09-2026; VPN enabled status= ""yes""; group = Admin;",High,Disable within 1 working day.
+F-008,POST_EXIT_ACTIVITY,AR-2,directory,aarti.deshpande,GCL-0181,Exit date = 14-11-2026; last permitted access = 14-11-2026 23:59:59 IST; last login = 21-11-2026  22:11:07 IST.,Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-009,POST_EXIT_ACTIVITY,AR-2,directory,komal.salunkhe,GCL-0060,Exit date = 31-03-2025; last permitted access = 31-03-2025 23:59:59 IST; last login = 17-11-2026  08:12:41 IST.,Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-010,CONTRACTOR_EXPIRED,AR-3,directory,ext.seema.pujari,CTR-04,Contractor access_end = 31-10-2026; review date =30-11-2026; account enabled = True,High,Disable within 1 working day and tell the sponsor.
+F-011,CONTRACTOR_EXPIRED,AR-3,vpn,ext.kailas.sawant,CTR-12,Contractor access_end = 15-11-2026; review date = 30-11-2026; account enabled = yes.,High,Disable within 1 working day and tell the sponsor.
+F-012,LEAVER_ENABLED,AR-1,booking_console,ashwini.ghorpade@ghatpath.example,GCL-0138,HR status = Left; exit_date = 31-10-2026; Booking Console status = Active.,High,Disable within 1 working day.
+F-013,LEAVER_ENABLED,AR-1,booking_console,amit.jadhav2@ghatpath.example,GCL-0204,HR status = Left; exit_date = 31-03-2025; Booking Console status = Active.,High,Disable within 1 working day.
+F-014,LEAVER_ENABLED,AR-1,booking_console,nikhil.ghorpade@ghatpath.example,GCL-0028,HR status = Left; exit_date = 14-08-2026; Booking Console status = Active.,High,Disable within 1 working day.
+F-015,LEAVER_ENABLED,AR-1,booking_console,pallavi.hiremath@ghatpath.example,GCL-0049,HR status = Left; exit_date = 30-10-2026; Booking Console status = Locked.,High,Disable within 1 working day.
+F-016,POST_EXIT_ACTIVITY,AR-2,booking_console,sameer.desai@ghatpath.example,GCL-0149,HR status = Left; Exit date = 31-10-2026; last login = 02-11-2026 10:12 IST.,Critical,Disable within 1 working day.
+F-017,POST_EXIT_ACTIVITY,AR-2,booking_console,komal.salunkhe@ghatpath.example,GCL-0060,HR status = Left; Exit date = 31-03-2025; last login = 16-11-2026 12:44 IST.,Critical,Disable within 1 working day.
+F-018,CONTRACTOR_EXPIRED,AR-3,booking_console,ext.seema.pujari@ghatpath.example,CTR-04,Contractor access_end = 31-10-2026; review date = 30-11-2026; Booking Console status = Active,High,Disable within 1 working day and tell the sponsor.
+F-019,LEAVER_ENABLED,AR-1,finance,GCL0182,GCL-0182,HR status = Left; exit_date = 16-10-2026; Finance active = Y.,High,Disable within 1 working day.
+F-020,POST_EXIT_ACTIVITY,AR-2,vpn,aarti.deshpande,GCL-0181,"HR status = Left; exit_date = 14-11-2026. Post-exit VPN activity detected. Detailed session timestamps, client IP addresses, bytes_in and bytes_out are recorded in ESCALATION.md.",Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+F-021,POST_EXIT_ACTIVITY,AR-2,vpn,komal.salunkhe,GCL-0060,"HR status = Left; exit_date = 31-03-2025. Post-exit VPN activity detected. Detailed session timestamps, client IP addresses, bytes_in and bytes_out are recorded in ESCALATION.md.",Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
