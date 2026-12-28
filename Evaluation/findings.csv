@@ -20,18 +20,3 @@ F-018,CONTRACTOR_EXPIRED,AR-3,booking_console,ext.seema.pujari@ghatpath.example,
 F-019,LEAVER_ENABLED,AR-1,finance,GCL0182,GCL-0182,HR status = Left; exit_date = 16-10-2026; Finance active = Y.,High,Disable within 1 working day.
 F-020,POST_EXIT_ACTIVITY,AR-2,vpn,aarti.deshpande,GCL-0181,"HR status = Left; exit_date = 14-11-2026. Post-exit VPN activity detected. Detailed session timestamps, client IP addresses, bytes_in and bytes_out are recorded in ESCALATION.md.",Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
 F-021,POST_EXIT_ACTIVITY,AR-2,vpn,komal.salunkhe,GCL-0060,"HR status = Left; exit_date = 31-03-2025. Post-exit VPN activity detected. Detailed session timestamps, client IP addresses, bytes_in and bytes_out are recorded in ESCALATION.md.",Critical,Escalate to the security lead today as a possible incident. Disable all of the person's accounts. Keep all logs. Do not contact the former employee.
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
-,,,,,,,,
